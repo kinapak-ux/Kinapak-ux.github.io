@@ -1,10 +1,10 @@
 // Offline helper for the games list: tries the network first so changes show straight away,
 // and falls back to the last saved copy when there's no signal. The games under /Claude/
 // have their own offline helpers, so this one leaves them alone.
-const CACHE = 'family-games-v2';
+const CACHE = 'family-games-v3';
 const SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png',
   // the pictures in the games list
-  '/icons/backgammon.png', '/icons/battleships.png', '/icons/card-battler.png', '/icons/chess.png', '/icons/echo-wheel.png', '/icons/family-quiz.png', '/icons/go.png', '/icons/hoop-shot.png', '/icons/pixel-gaffer.png', '/icons/scoot-city.png', '/icons/snap-race.png', '/icons/synth.png', '/icons/times-tables.png'];
+  '/icons/backgammon.png', '/icons/battleships.png', '/icons/card-battler.png', '/icons/chess.png', '/icons/echo-wheel.png', '/icons/family-quiz.png', '/icons/go.png', '/icons/hoop-shot.png', '/icons/pixel-gaffer.png', '/icons/scoot-city.png', '/icons/snap-race.png', '/icons/synth.png', '/icons/tee-time.png', '/icons/times-tables.png'];
 
 self.addEventListener('install', e => {
   self.skipWaiting();
